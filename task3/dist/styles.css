@@ -1,0 +1,46 @@
+#html {
+    font-family: "Libre Baskerville";
+    font-size: 16px;
+    background-color: #f9f5f0;
+    color: #45171d;
+}
+
+body {
+    max-width: 600px;
+    text-align: center;
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+h1 {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+h2 {
+    padding-bottom: 0.5rem;
+}
+
+h3 {
+    padding-bottom: 0.5rem;
+    font-style: italic;
+}
+
+p {
+    margin-top: 1rem;
+    margin-bottom: 0.5rem;
+    line-height: 1.25rem;
+}
+
+footer {
+    font-style: italic;
+    text-align: right;
+}
+
+@media screen and (max-width: 400px) {
+    p {
+        display: none;
+    }
+}
